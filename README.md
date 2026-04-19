@@ -4,7 +4,7 @@
 
 Este projeto tem como objetivo analisar os principais fatores que influenciam o desempenho acadêmico dos estudantes, identificando padrões que impactam a aprovação.
 
-
+---
 
 ❓ Perguntas de negócio
 
@@ -16,7 +16,7 @@ O acesso à internet impacta as notas?
 
 Atividades extracurriculares fazem diferença?
 
-
+---
 
 📁 Dataset
 
@@ -42,7 +42,7 @@ final_score: Pontuação final
 
 passed: Aprovado
 
-
+---
 
 🔎 Etapas da análise
 
@@ -62,7 +62,7 @@ Correlação
 
 Identificação das variáveis mais relacionadas ao desempenho
 
-
+---
 
 📈 Principais insights
 
@@ -76,7 +76,7 @@ Identificação das variáveis mais relacionadas ao desempenho
 
 📌 Fatores comportamentais (estudo e frequência) são mais relevantes do que fatores externos
 
-
+---
 
 💡 Recomendações
 
@@ -86,7 +86,7 @@ Monitorar frequência como indicador de risco
 
 Criar estratégias de apoio para alunos com baixo engajamento
 
-
+---
 
 🛠️ Ferramentas utilizadas
 
