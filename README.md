@@ -4,7 +4,7 @@
 
 Este projeto tem como objetivo analisar os principais fatores que influenciam o desempenho acadêmico dos estudantes, identificando padrões que impactam a aprovação.
 
---
+
 
 ❓ Perguntas de negócio
 
@@ -15,6 +15,7 @@ A frequência influencia na aprovação?
 O acesso à internet impacta as notas?
 
 Atividades extracurriculares fazem diferença?
+
 
 
 📁 Dataset
@@ -42,35 +43,25 @@ final_score: Pontuação final
 passed: Aprovado
 
 
+
 🔎 Etapas da análise
 
 Exploração dos dados (EDA)
 
-Estrutura do dataset
-
-Tipos de variáveis
-
-Verificação de valores nulos
+Estrutura do dataset, Tipos de variáveis, Verificação de valores nulos
 
 Análise exploratória
 
-Distribuição das notas
-
-Relação entre horas de estudo e desempenho
-
-Comparação entre alunos aprovados e reprovados
+Distribuição das notas, Relação entre horas de estudo e desempenho, Comparação entre alunos aprovados e reprovados
 
 Análise de variáveis
 
-Impacto da frequência
-
-Influência do acesso à internet
-
-Participação em atividades extracurriculares
+Impacto da frequência, Influência do acesso à internet, Participação em atividades extracurriculares
 
 Correlação
 
 Identificação das variáveis mais relacionadas ao desempenho
+
 
 
 📈 Principais insights
@@ -86,6 +77,7 @@ Identificação das variáveis mais relacionadas ao desempenho
 📌 Fatores comportamentais (estudo e frequência) são mais relevantes do que fatores externos
 
 
+
 💡 Recomendações
 
 Incentivar hábitos consistentes de estudo
@@ -93,6 +85,7 @@ Incentivar hábitos consistentes de estudo
 Monitorar frequência como indicador de risco
 
 Criar estratégias de apoio para alunos com baixo engajamento
+
 
 
 🛠️ Ferramentas utilizadas
